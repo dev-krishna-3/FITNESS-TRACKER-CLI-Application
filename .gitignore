@@ -1,0 +1,17 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+build/
+
+# IDE files
+.vscode/
+
+# Project Data and Logs
+# Ignoring database txt files to prevent pushing user data to GitHub
+*.txt
+logs/
+
+# Do not ignore README and CMakeLists if they exist
+!README.md
+!CMakeLists.txt
